@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-01-15T17:02:10.409468" rpa="false" schemaversion="5">
+<suite id="s1" name="LoginTestcases" source="C:\Users\vishe\RobotFramework\LoginScenarios\LoginTestcases.robot">
+<kw name="Open Login Page" owner="LoginKeywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:10.585993" level="INFO">Opening browser 'chrome' to base url 'https://practicetestautomation.com/practice-test-login/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-15T17:02:10.585791" elapsed="4.080042"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-15T17:02:14.666774" elapsed="0.023159"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:02:14.690130" elapsed="0.068312"/>
+</kw>
+<status status="PASS" start="2026-01-15T17:02:10.585316" elapsed="4.173282"/>
+</kw>
+<test id="s1-t1" name="Valid Login" line="11">
+<kw name="Login Scenario" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:02:14.760417" elapsed="0.027806"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:14.788742" level="INFO">Typing text 'student' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:14.788456" elapsed="0.124263"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:15.914476" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:14.913491" elapsed="1.001177"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:15.915396" level="INFO">Typing text 'Password123' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:15.914960" elapsed="0.096073"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:17.050307" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:16.011237" elapsed="1.039477"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:17.053519" level="INFO">Clicking button 'id=submit'.</msg>
+<arg>id=submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:17.051472" elapsed="0.994097"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${expected_msg}</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-01-15T17:02:18.045772" elapsed="0.011502"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:19.059510" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:18.057627" elapsed="1.002140"/>
+</kw>
+<arg>student</arg>
+<arg>Password123</arg>
+<arg>Logged In Successfully</arg>
+<status status="PASS" start="2026-01-15T17:02:14.759910" elapsed="4.300097"/>
+</kw>
+<kw name="Go Back To Login Page" owner="LoginKeywords" type="TEARDOWN">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:20.063632" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:19.062066" elapsed="1.001828"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:20.064582" level="INFO">Opening url 'https://practicetestautomation.com/practice-test-login/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-01-15T17:02:20.064235" elapsed="0.483692"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:02:20.548300" elapsed="0.030026"/>
+</kw>
+<status status="PASS" start="2026-01-15T17:02:19.061523" elapsed="1.517063"/>
+</kw>
+<status status="PASS" start="2026-01-15T17:02:14.758702" elapsed="5.820482"/>
+</test>
+<test id="s1-t2" name="Invalid Username" line="12">
+<kw name="Login Scenario" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:02:20.582492" elapsed="0.023712"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:20.606884" level="INFO">Typing text 'incorrectUser' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:20.606454" elapsed="0.081215"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:21.688523" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:20.687858" elapsed="1.000892"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:21.689553" level="INFO">Typing text 'Password123' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:21.689080" elapsed="0.085423"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:22.777280" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:21.774850" elapsed="1.002676"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:22.778336" level="INFO">Clicking button 'id=submit'.</msg>
+<arg>id=submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:22.777915" elapsed="0.109433"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${expected_msg}</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-01-15T17:02:22.887534" elapsed="0.028896"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:23.918070" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:22.916773" elapsed="1.001432"/>
+</kw>
+<arg>incorrectUser</arg>
+<arg>Password123</arg>
+<arg>Your username is invalid!</arg>
+<status status="PASS" start="2026-01-15T17:02:20.581867" elapsed="3.336456"/>
+</kw>
+<kw name="Go Back To Login Page" owner="LoginKeywords" type="TEARDOWN">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:24.921150" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:23.919479" elapsed="1.001838"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:24.922030" level="INFO">Opening url 'https://practicetestautomation.com/practice-test-login/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-01-15T17:02:24.921554" elapsed="0.504911"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:02:25.426672" elapsed="0.026506"/>
+</kw>
+<status status="PASS" start="2026-01-15T17:02:23.919128" elapsed="1.534194"/>
+</kw>
+<status status="PASS" start="2026-01-15T17:02:20.580798" elapsed="4.872819"/>
+</test>
+<test id="s1-t3" name="Invalid Password" line="13">
+<kw name="Login Scenario" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:02:25.455688" elapsed="0.017628"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:25.474065" level="INFO">Typing text 'student' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:25.473597" elapsed="0.090151"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:26.565328" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:25.564005" elapsed="1.001554"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:26.566328" level="INFO">Typing text 'incorrectPasswor' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:26.565877" elapsed="0.061965"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:27.629207" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:26.628037" elapsed="1.001430"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:27.630239" level="INFO">Clicking button 'id=submit'.</msg>
+<arg>id=submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:27.629840" elapsed="0.118919"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${expected_msg}</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-01-15T17:02:27.748904" elapsed="0.007366"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:28.757737" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:27.756402" elapsed="1.001688"/>
+</kw>
+<arg>student</arg>
+<arg>incorrectPasswor</arg>
+<arg>Your password is invalid!</arg>
+<status status="PASS" start="2026-01-15T17:02:25.455058" elapsed="3.303374"/>
+</kw>
+<kw name="Go Back To Login Page" owner="LoginKeywords" type="TEARDOWN">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:29.763372" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:28.761194" elapsed="1.002560"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:29.764787" level="INFO">Opening url 'https://practicetestautomation.com/practice-test-login/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-01-15T17:02:29.764267" elapsed="0.419626"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:02:30.184278" elapsed="0.024428"/>
+</kw>
+<status status="PASS" start="2026-01-15T17:02:28.760235" elapsed="1.448657"/>
+</kw>
+<status status="PASS" start="2026-01-15T17:02:25.454347" elapsed="4.754908"/>
+</test>
+<test id="s1-t4" name="Invalid Both" line="14">
+<kw name="Login Scenario" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:02:30.211824" elapsed="0.019664"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:30.232222" level="INFO">Typing text 'incorrectUser' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:30.231784" elapsed="0.073927"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:31.306878" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:30.305912" elapsed="1.001202"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:31.307982" level="INFO">Typing text 'incorrectPassword' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:31.307476" elapsed="0.097422"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:32.406067" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:31.405041" elapsed="1.001453"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:32.412961" level="INFO">Clicking button 'id=submit'.</msg>
+<arg>id=submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:32.407115" elapsed="0.122071"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${expected_msg}</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-01-15T17:02:32.529371" elapsed="0.007578"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:33.537731" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:32.537125" elapsed="1.000838"/>
+</kw>
+<arg>incorrectUser</arg>
+<arg>incorrectPassword</arg>
+<arg>Your username is invalid!</arg>
+<status status="PASS" start="2026-01-15T17:02:30.211290" elapsed="3.326927"/>
+</kw>
+<kw name="Go Back To Login Page" owner="LoginKeywords" type="TEARDOWN">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:34.541515" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:33.540087" elapsed="1.001630"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:34.542317" level="INFO">Opening url 'https://practicetestautomation.com/practice-test-login/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-01-15T17:02:34.542012" elapsed="0.447091"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:02:34.989447" elapsed="0.017474"/>
+</kw>
+<status status="PASS" start="2026-01-15T17:02:33.539445" elapsed="1.467609"/>
+</kw>
+<status status="PASS" start="2026-01-15T17:02:30.210390" elapsed="4.797034"/>
+</test>
+<test id="s1-t5" name="Empty Credentials" line="15">
+<kw name="Login Scenario" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:02:35.009662" elapsed="0.012399"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:35.022456" level="INFO">Typing text '' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:35.022227" elapsed="0.061107"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:36.084871" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:35.083519" elapsed="1.001665"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:36.086234" level="INFO">Typing text '' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:36.085631" elapsed="0.061347"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:37.148198" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:36.147127" elapsed="1.001299"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:37.149113" level="INFO">Clicking button 'id=submit'.</msg>
+<arg>id=submit</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-15T17:02:37.148743" elapsed="0.123852"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${expected_msg}</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-01-15T17:02:37.272943" elapsed="0.013332"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:38.288234" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:37.286577" elapsed="1.001988"/>
+</kw>
+<arg>${EMPTY}</arg>
+<arg>${EMPTY}</arg>
+<arg>Your username is invalid!</arg>
+<status status="PASS" start="2026-01-15T17:02:35.008637" elapsed="3.280227"/>
+</kw>
+<kw name="Go Back To Login Page" owner="LoginKeywords" type="TEARDOWN">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-15T17:02:39.292536" level="INFO">Slept 1 second.</msg>
+<arg>${WAIT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-15T17:02:38.291030" elapsed="1.001808"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-01-15T17:02:39.293631" level="INFO">Opening url 'https://practicetestautomation.com/practice-test-login/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-01-15T17:02:39.293247" elapsed="0.497789"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-15T17:02:39.791325" elapsed="0.013306"/>
+</kw>
+<status status="PASS" start="2026-01-15T17:02:38.290326" elapsed="1.514442"/>
+</kw>
+<status status="PASS" start="2026-01-15T17:02:35.008040" elapsed="4.796917"/>
+</test>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-01-15T17:02:39.805976" elapsed="2.270506"/>
+</kw>
+<status status="PASS" start="2026-01-15T17:02:10.410886" elapsed="31.665774"/>
+</suite>
+<statistics>
+<total>
+<stat pass="5" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="LoginTestcases" id="s1" pass="5" fail="0" skip="0">LoginTestcases</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
